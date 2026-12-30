@@ -19,7 +19,7 @@ What has been confirmed is that this update changes the `stage1` boot.
 
 ### FW7 K1.07e
 
-Updater dated 2026-12-25, released 2026-12-30. The package has no changelog, and as of 2026-12-30 neither ezflash.cn nor ezflashomega.com lists this version. The changelog passed around with the release:
+Updater dated 2026-12-25, released 2026-12-30. The package has no changelog. As of 2026-12-30 ezflash.cn has the download but no changelog for it, and ezflashomega.com does not list this version yet. The changelog passed around with the release:
 
 * Fixed compatibility with some ROMs
 * Increase speed in the menu
