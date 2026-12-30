@@ -19,16 +19,16 @@ What has been confirmed is that this update changes the `stage1` boot.
 
 ### FW7 K1.07e
 
-Updater dated 2026-12-25, released 2026-12-30. From the release announcement:
-
-* Fixed compatibility with some ROMs
-* Increase speed in the menu
-* List only folders and GB/GBC ROMs
-* Compatible with slower speed MicroSD
+Updater dated 2026-12-25, released 2026-12-30. The package has no changelog.
 
 ### FW6 K1.06e
 
-Released 2026-11-24, withdrawn two days later, and released again on 2026-11-27 with a new updater and kernel. Both packages are here. Neither has a changelog.
+Released 2026-11-24, withdrawn two days later, and released again on 2026-11-27 with a new updater and kernel. Both packages are here. Neither has a changelog in it. From ezflashomega.com:
+
+* Compatible with more console (Analogue Pocket/MODRETRO)
+* Updated SD speed
+* Updated RTC
+* Added recently played list (Press start in the menu)
 
 ### FW5 K1.05e
 
