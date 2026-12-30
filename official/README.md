@@ -28,7 +28,7 @@ Updater dated 2026-12-25, released 2026-12-30. From the release announcement:
 
 ### FW6 K1.06e
 
-Released 2026-11-27. The package has no changelog. It replaced a package of 2026-11-24 that was withdrawn after two days.
+Released 2026-11-24, withdrawn two days later, and released again on 2026-11-27 with a new updater and kernel. Both packages are here. Neither has a changelog.
 
 ### FW5 K1.05e
 
