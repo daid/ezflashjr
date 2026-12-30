@@ -34,4 +34,4 @@ In `FW5-2021-09-18`. Shipped in the 2021-09-18 updater, and the same ROM is in t
 
 ### FW6 and FW7
 
-The FW6 (2026-11-24 and 2026-11-27) and FW7 (2026-12-25) updaters carry the same ROM as `FW5-2021-09-18`, byte for byte, taken from the block RAM contents of their bitstreams the same way.
+The FW6 (2026-11-24 and 2026-11-27) and FW7 (2026-12-25) updaters carry the same ROM as `FW5-2021-09-18`, taken from the block RAM contents of their bitstreams the same way.
